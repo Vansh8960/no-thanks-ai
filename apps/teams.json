@@ -1,0 +1,16 @@
+{
+  "name": "Microsoft Teams",
+  "about": "Copilot and AI features.",
+  "found_by": [
+    "package:MSTeams",
+    "web"
+  ],
+  "steps": [
+    "In Teams for personal use, open Settings.",
+    "Select Privacy.",
+    "Turn off Use AI features."
+  ],
+  "limits": "This switch is for Teams for personal use. In work or school Teams, Copilot is controlled by your admin, so there is no user switch to turn it off.",
+  "source": "https://support.microsoft.com/en-us/teams/personal/premium-copilot/use-ai-features-microsoft-teams-for-personal-use",
+  "checked": "2027-01-01"
+}
