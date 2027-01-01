@@ -10,7 +10,7 @@
     "Select Privacy.",
     "Turn off Use AI features."
   ],
-  "limits": "This switch is for Teams for personal use. In work or school Teams, Copilot is controlled by your admin, so there is no user switch to turn it off.",
+  "limits": "The AI buttons stay visible, but they stop working. This switch is only in Teams for personal use. At work or school, your admin controls Copilot.",
   "source": "https://support.microsoft.com/en-us/teams/personal/premium-copilot/use-ai-features-microsoft-teams-for-personal-use",
   "checked": "2027-01-01"
 }
