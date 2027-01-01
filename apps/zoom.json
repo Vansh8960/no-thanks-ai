@@ -9,6 +9,7 @@
     "Under Meeting, turn off Allow users to ask questions in-meeting with AI and Meeting summary with AI",
     "Turn off any other AI features you do not want (locked ones need an admin)"
   ],
+  "limits": "Some features, such as Chat compose and Email compose, can only be turned off by the account owner or an admin, in Admin Center.",
   "source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0057623",
   "checked": "2027-01-01"
 }
