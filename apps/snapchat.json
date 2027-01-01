@@ -8,7 +8,7 @@
     "Tap \"Chat and Notification Settings\".",
     "Tap \"Clear from Chat Feed\", then confirm."
   ],
-  "limits": "This only removes My AI from the Chat feed. It does not delete data you have already shared with My AI.",
+  "limits": "This only removes My AI from the Chat feed. A My AI button can still show at the top of the Chat screen. It does not delete data you have already shared with My AI.",
   "source": "https://help.snapchat.com/hc/en-gb/articles/13387249333780-How-do-I-unpin-or-remove-My-AI",
   "checked": "2026-12-31"
 }
