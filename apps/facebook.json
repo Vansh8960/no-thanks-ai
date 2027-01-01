@@ -1,0 +1,16 @@
+{
+  "name": "Facebook",
+  "about": "Meta AI chat and AI comment summaries on posts.",
+  "found_by": ["web"],
+  "steps": [
+    "To mute Meta AI, open the Meta AI chat from search",
+    "Tap the i at the top right",
+    "Tap Mute, then Until I change it",
+    "To stop AI summaries on your posts, open Settings and privacy, then Settings",
+    "Open Audience and visibility, then Posts",
+    "Turn off Allow comment summaries on your posts"
+  ],
+  "limits": "Facebook has no switch to turn Meta AI off. Muting only silences the chat, and Meta AI stays in search.",
+  "source": "https://www.facebook.com/help/1546353492610426",
+  "checked": "2027-01-01"
+}
