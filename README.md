@@ -71,6 +71,6 @@ You can add an app without knowing how to program. It is one small file, and you
 - [Read the short guide](CONTRIBUTING.md)
 - [Report a problem](https://github.com/Viranshul-P/no-thanks-ai/issues/new/choose)
 
-**Taking part in Social Winter of Code?** We have applied for Season 7 and are waiting for an answer. Tasks with the [`SWoC27` label](https://github.com/Viranshul-P/no-thanks-ai/issues?q=is%3Aissue+is%3Aopen+label%3ASWoC27+no%3Aassignee) are ready to take. SWOC counts pull requests merged from 1 January, so tell us if you want yours merged sooner.
+**Taking part in Social Winter of Code?** This project is part of SWOC Season 7. Tasks with the [`SWoC27` label](https://github.com/Viranshul-P/no-thanks-ai/issues?q=is%3Aissue+is%3Aopen+label%3ASWoC27+no%3Aassignee) are ready to take. SWOC counts pull requests merged from 1 January, so tell us if you want yours merged sooner.
 
 Free to use and change under the [MIT licence](LICENSE).
