@@ -60,3 +60,7 @@ To put a quote mark inside a line, write `\"` as in the example.
 ## Stuck?
 
 Ask in the task. No question is too small.
+
+## Like the project?
+
+Please give it a ⭐ [star](https://github.com/Viranshul-P/no-thanks-ai). It helps more people find it. It is optional and has no effect on reviews.
