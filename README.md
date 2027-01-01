@@ -32,6 +32,8 @@ To get everything back, press **Undo everything**.
 | Notepad | Copilot app |
 | Paint | LinkedIn |
 | VS Code | DuckDuckGo |
+| | Microsoft Teams |
+| | Snapchat |
 
 Some AI has no off switch, such as Meta AI in WhatsApp. The app tells you when that is so.
 
